@@ -1,5 +1,12 @@
 # Project Maxwell
 
+
+## Research Articles
+
+- [Running Modern Agentic AI on Obsolete Hardware: Lessons from Project Maxwell](articles/001-running-agentic-ai-on-obsolete-hardware.md) — December 2, 2026
+
+  An introduction to Project Maxwell, covering inference performance, agentic capabilities, tool-calling reliability, GPU memory optimization, and software-enforced security.
+
 ## Agentic AI on Obsolete Hardware
 
 ### Motivation
