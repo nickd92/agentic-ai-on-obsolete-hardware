@@ -221,3 +221,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project Maxwell exclusions
+
+# Model weights
+*.gguf
+*.safetensors
+*.bin
+
+# Credentials and private keys
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+secrets/
+.ssh/
+
+# Private operational data
+private/
+raw-logs/
+prompt-capture/
+email-data/
+.openclaw/
+
+# Temporary experiment data
+*.log
+*.tmp
+
+# llama.cpp secrets
+.webui_secret_key
