@@ -24,8 +24,31 @@ Hardware and software snapshot: December 2, 2026.
 - 24 GiB DDR3
 - Two 4 GiB modules
 - Two 8 GiB modules
-- Firmware-reported speed: 800 MT/s
-- Actual memory transfer rate requires verification
+- Memory clock: 800 MHz
+- Effective transfer rate: DDR3-1600 (1600 MT/s)
+- Theoretical dual-channel bandwidth: 25.6 GB/s
+- SMBIOS incorrectly reports 800 MT/s
+
+### Memory Frequency Verification
+
+The actual configured frequency was verified on
+December 2, 2026, by reading the AMD Family 15h
+DRAM Configuration High register:
+
+    sudo setpci -s 00:18.2 94.L
+
+Register value: 0x0f598892
+
+- MemClkFreq (bits 4:0): 0x12
+- MemClkFreqVal (bit 7): 1
+
+According to AMD's Family 15h Models 00h-0Fh
+BIOS and Kernel Developer's Guide, this corresponds
+to an 800 MHz clock and DDR3-1600 operation.
+
+The selected DRAM controller was verified.
+Actual sustained memory bandwidth has not been
+measured.
 - Swap: 2 GiB
 
 ## Graphics Accelerator
