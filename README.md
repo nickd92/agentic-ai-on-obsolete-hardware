@@ -7,6 +7,27 @@
 
   An introduction to Project Maxwell, covering inference performance, agentic capabilities, tool-calling reliability, GPU memory optimization, and software-enforced security.
 
+## Recent Experimental Results
+
+- [MAX-0003: Small-Model Agentic Reliability](experiments/MAX-0003.md) — December 3, 2026
+
+  Gemma 4 E4B completed a 21-task Gmail agentic benchmark
+  with seven passes, five partial results, and nine failures
+  following transcript audit. The experiment examines tool
+  selection, error recovery, context-dependent performance,
+  and security-policy recognition.
+
+- [MAX-0004: Programming Capability and Agentic Reliability](experiments/MAX-0004.md) — December 3, 2026
+
+  Nine diagnostic scenarios investigate the distinction
+  between Python programming ability and reliable autonomous
+  workflow execution. All five synthetic programming tasks
+  passed, but real-data workflows exposed retrieval,
+  verification, and result-reporting failures.
+
+- [Gmail Agentic Benchmark v1.0](benchmarks/agentic/gmail-v1.md)
+- [MAX-0003 Machine-Readable Results](benchmarks/agentic/MAX-0003-results.csv)
+
 ## Agentic AI on Obsolete Hardware
 
 ### Motivation
