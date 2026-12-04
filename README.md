@@ -9,6 +9,18 @@
 
 ## Recent Experimental Results
 
+- [MAX-0005: Autonomous Error Recovery and Agentic Reliability](experiments/MAX-0005.md) — December 3, 2026
+
+  Gemma 4 26B-A4B completed the same 21-task Gmail
+  benchmark with eleven passes, ten partial results,
+  and no outright failures. Transcript auditing
+  established autonomous error recovery and successful
+  human-authorized mailbox modification.
+
+  [Audited results](benchmarks/agentic/MAX-0005-results.csv) |
+  [Inference performance](benchmarks/agentic/MAX-0005-performance.csv)
+
+
 - [MAX-0003: Small-Model Agentic Reliability](experiments/MAX-0003.md) — December 3, 2026
 
   Gemma 4 E4B completed a 21-task Gmail agentic benchmark
